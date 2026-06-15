@@ -1,0 +1,32 @@
+[
+    {
+      "id": "setup-dev-environment",
+      "question": "How do I set up the development environment?",
+      "answer": "To set up the development environment, follow these steps:\n\n1. Clone the repository: `git clone https://github.com/org/repo.git`\n2. Install dependencies: `npm install`\n3. Copy `.env.example` to `.env` and configure your environment variables\n4. Run the development server: `npm run dev`\n\nIf you encounter any issues, check the troubleshooting section in the README.md file.",
+      "keywords": ["setup", "environment", "development", "install", "clone", "configure"]
+    },
+    {
+      "id": "submit-pr",
+      "question": "How do I submit a pull request?",
+      "answer": "To submit a pull request:\n\n1. Fork the repository using the 'Fork' button on GitHub\n2. Clone your fork: `git clone https://github.com/YOUR-USERNAME/repo.git`\n3. Create a new branch: `git checkout -b feature/your-feature-name`\n4. Make your changes and commit them with a descriptive message\n5. Push to your fork: `git push origin feature/your-feature-name`\n6. Go to the original repository and click 'New pull request'\n7. Select 'compare across forks' and select your fork and branch\n8. Fill out the PR template with details about your changes\n\nPlease make sure your code follows our style guidelines and passes all tests.",
+      "keywords": ["PR", "pull request", "submit", "contribute", "fork", "branch"]
+    },
+    {
+      "id": "test-guidelines",
+      "question": "What are the testing guidelines for this project?",
+      "answer": "Our testing guidelines are as follows:\n\n1. All new features should have unit tests\n2. Aim for at least 80% test coverage for new code\n3. Use Jest for unit tests and Cypress for end-to-end tests\n4. Follow the AAA pattern (Arrange-Act-Assert) for test structure\n5. Mock external dependencies\n6. Run tests locally before submitting a PR: `npm test`\n\nIf you need help writing tests, feel free to ask in our Discord channel or refer to the existing tests for examples.",
+      "keywords": ["testing", "tests", "jest", "cypress", "coverage", "unit tests"]
+    },
+    {
+      "id": "code-style",
+      "question": "What code style should I follow?",
+      "answer": "We follow a specific code style to maintain consistency:\n\n1. We use ESLint and Prettier for code formatting\n2. Run `npm run lint` to check your code and `npm run format` to automatically fix issues\n3. Use camelCase for variables and functions\n4. Use PascalCase for class and component names\n5. Use meaningful variable names instead of abbreviations\n6. Add JSDoc comments for functions\n7. Keep functions small and focused on a single task\n\nOur CI pipeline will automatically check your code style when you submit a PR.",
+      "keywords": ["style", "lint", "eslint", "prettier", "formatting", "convention"]
+    },
+    {
+      "id": "project-structure",
+      "question": "How is the project structured?",
+      "answer": "Our project follows a modular structure:\n\n- `/src`: Main source code\n  - `/components`: Reusable UI components\n  - `/pages`: Page-level components\n  - `/api`: API-related code\n  - `/utils`: Utility functions\n  - `/hooks`: Custom React hooks\n  - `/context`: React context providers\n  - `/types`: TypeScript type definitions\n- `/public`: Static assets\n- `/tests`: Test files\n- `/docs`: Documentation\n\nThis structure helps us maintain separation of concerns and makes the codebase easier to navigate. When adding new features, please place files in the appropriate directories.",
+      "keywords": ["structure", "organization", "folders", "directories", "layout"]
+    }
+  ]

@@ -1,0 +1,17 @@
+{
+    "actionType": "DM_WITH_APPROVAL",
+    "notifyUsers": ["maintainer1", "maintainer2"],
+    "llmAgents": [],
+    "matchThreshold": 0.85,
+    "platforms": {
+      "github": {
+        "repositories": ["owner/repo1", "owner/repo2"],
+        "token": "GITHUB_TOKEN"
+      },
+      "rocketchat": {
+        "channels": ["help", "contributors", "dev-questions"],
+        "webhook_url": "https://rocketchat.example.com/hooks/abc123",
+        "api_token": "ROCKETCHAT_TOKEN"
+      }
+    }
+  }
